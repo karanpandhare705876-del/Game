@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kilhage.github.io/courier/"><strong>▶ PLAY GAME ONLINE</strong></a>
+  <a href="https://karanpandhare705876-del.github.io/Game/"><strong>▶ PLAY GAME ONLINE</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/karanpandhare705876-del/Game/releases/latest"><strong>📱 APK DOWNLOAD</strong></a>
 </p>
@@ -23,7 +23,7 @@ Courier is a browser-based 2D platformer. It includes a complete course with ene
 
 ## Play on Android or computer
 
-- Open the **Play Game Online** link above in a browser.
+- Open the **Play Game Online** link above in a browser. The first GitHub Pages deployment may take a few minutes after the workflow completes.
 - On a phone, use the on-screen touch buttons.
 - On a computer, use the keyboard:
   - **Left / Right** or **A / D** — move
@@ -55,5 +55,6 @@ This repository contains a copy of the open-source **Courier** game by **Emil Ki
 
 - Original source: https://github.com/kilhage/courier
 - Original browser demo: https://kilhage.github.io/courier/
+- This repository Pages URL: https://karanpandhare705876-del.github.io/Game/
 
 The ChatGPT logo above is used only as an identifying image. ChatGPT and the OpenAI logo are trademarks of OpenAI; this repository is an independent game project and is not affiliated with or endorsed by OpenAI.
